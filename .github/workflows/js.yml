@@ -13,3 +13,5 @@ jobs:
         working-directory: app
       - run: npm run lint
         working-directory: app
+      - run: npm ci --no-audit
+      - run: npm run lint
