@@ -5,31 +5,31 @@ import PropTypes from 'prop-types';
 
 // eslint-disable-next-line complexity
 export default function Fields({ readOnly = false, row = null }) {
-	const image = useRef(null);
+	const imageRef = useRef(null);
 
 	const onScroll = () => {
-		if (!image || !image.current) {
+		if (!imageRef || !imageRef.current) {
 			return;
 		}
 
-		const imageTop = image.current.getAttribute('data-sticky-offset-top');
+		const imageTop = imageRef.current.getAttribute('data-sticky-offset-top');
 		const headerHeight = 88;
 		const margin = 8;
 		const threshold = imageTop - headerHeight - margin;
 		if (window.scrollY >= threshold) {
-			image.current.classList.add('sticky');
+			imageRef.current.classList.add('sticky');
 		} else {
-			image.current.classList.remove('sticky');
+			imageRef.current.classList.remove('sticky');
 		}
 	};
 
 	const onResize = () => {
-		if (!image || !image.current) {
+		if (!imageRef || !imageRef.current) {
 			return;
 		}
 
-		image.current.classList.remove('sticky');
-		image.current.setAttribute('data-sticky-offset-top', image.current.offsetTop);
+		imageRef.current.classList.remove('sticky');
+		imageRef.current.setAttribute('data-sticky-offset-top', imageRef.current.offsetTop);
 		onScroll();
 	};
 
@@ -43,7 +43,7 @@ export default function Fields({ readOnly = false, row = null }) {
 	}, []);
 
 	useEffect(() => {
-		if (image && image.current) {
+		if (imageRef && imageRef.current) {
 			onResize();
 			onScroll();
 		}
@@ -103,7 +103,7 @@ export default function Fields({ readOnly = false, row = null }) {
 		<>
 			{readOnly && src ? (
 				<p className="center">
-					<a href={src} id="front-image" rel="noreferrer" target="_blank">
+					<a href={src} id="front-imageRef" rel="noreferrer" target="_blank">
 						<img alt="" height={200} src={src} />
 					</a>
 				</p>
@@ -115,11 +115,11 @@ export default function Fields({ readOnly = false, row = null }) {
 					<Field afterChange={autopopulate} label="Name" name="name" readOnly={readOnly} required />
 					<Field label="Slug" name="slug" readOnly required />
 					<Field
-						accept="image/*"
+						accept="imageRef/*"
 						imageHeight={200}
 						imagePrefix={import.meta.env.VITE_API_URL}
 						imagePreview
-						label="Front image"
+						label="Front imageRef"
 						linkAttributes={{ rel: 'noreferrer', target: '_blank' }}
 						linkImage
 						name="front_image"
@@ -128,8 +128,8 @@ export default function Fields({ readOnly = false, row = null }) {
 						type="file"
 					/>
 					<Field
-						accept="image/*"
-						label="Info image"
+						accept="imageRef/*"
+						label="Info imageRef"
 						name="info_image"
 						note="Upload a photo of the nutritional information."
 						type="file"
@@ -159,9 +159,9 @@ export default function Fields({ readOnly = false, row = null }) {
 				<small>{` (per ${row.serving_size || ''} ${row.serving_units || 'serving'})`}</small>
 			</h2>
 
-			<div className={infoImageSrc ? '' : 'nutrition-facts--no-image'} id="nutrition-facts">
+			<div className={infoImageSrc ? '' : 'nutrition-facts--no-imageRef'} id="nutrition-facts">
 				{infoImageSrc ? (
-					<a href={infoImageLink} id="nutrition-facts__link" ref={image} rel="noreferrer" target="_blank">
+					<a href={infoImageLink} id="nutrition-facts__link" ref={imageRef} rel="noreferrer" target="_blank">
 						<img alt="Nutrition facts" id="nutrition-facts__img" loading="lazy" src={infoImageSrc} width={500} />
 					</a>
 				) : null}

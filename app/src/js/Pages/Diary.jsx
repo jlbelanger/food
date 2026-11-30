@@ -3,7 +3,7 @@ import { errorMessageText, mapTrackables, pad, pluralize, prettyDate } from '../
 import { Link, useNavigate, useSearchParams } from 'react-router';
 import { useContext, useEffect, useState } from 'react';
 import Auth from '../Utilities/Auth.js';
-import ChevronIcon from '../../svg/chevron.svg?react'; // eslint-disable-line import/no-unresolved
+import ChevronIcon from '../../svg/chevron.svg?react';
 import { colorsLight } from '../Utilities/Colors.js';
 import DiaryAddExtra from '../Components/DiaryAddExtra.jsx';
 import DiaryAddFood from '../Components/DiaryAddFood.jsx';
@@ -11,11 +11,11 @@ import DiaryAddMeal from '../Components/DiaryAddMeal.jsx';
 import DiaryWeight from '../Components/DiaryWeight.jsx';
 import FoodLink from '../Components/FoodLink.jsx';
 import MetaTitle from '../Components/MetaTitle.jsx';
-import PencilIcon from '../../svg/pencil.svg?react'; // eslint-disable-line import/no-unresolved
+import PencilIcon from '../../svg/pencil.svg?react';
 import TrackableBody from '../Components/TrackableBody.jsx';
 import TrackableFoot from '../Components/TrackableFoot.jsx';
 import TrackableHead from '../Components/TrackableHead.jsx';
-import XIcon from '../../svg/x.svg?react'; // eslint-disable-line import/no-unresolved
+import XIcon from '../../svg/x.svg?react';
 
 export default function Diary() {
 	const api = Api.instance();

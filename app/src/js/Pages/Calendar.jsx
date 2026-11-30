@@ -3,7 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router';
 import { useEffect, useState } from 'react';
 import { Api } from '@jlbelanger/formosa';
 import Auth from '../Utilities/Auth.js';
-import ChevronIcon from '../../svg/chevron.svg?react'; // eslint-disable-line import/no-unresolved
+import ChevronIcon from '../../svg/chevron.svg?react';
 import Error from '../Error.jsx';
 import { mapTrackables } from '../Utilities/Helpers.jsx';
 import MetaTitle from '../Components/MetaTitle.jsx';

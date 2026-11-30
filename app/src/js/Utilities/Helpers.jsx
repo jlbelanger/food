@@ -1,5 +1,5 @@
 import Auth from './Auth.js';
-import CheckIcon from '../../svg/check.svg?react'; // eslint-disable-line import/no-unresolved
+import CheckIcon from '../../svg/check.svg?react';
 import { Link } from 'react-router';
 
 export const afterSubmitFailure = (error) => {

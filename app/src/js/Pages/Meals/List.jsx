@@ -1,10 +1,10 @@
 import { Alert, Api, FormosaContext, Input } from '@jlbelanger/formosa';
 import { filterByKeys, sortByKey } from '../../Utilities/Table.js';
 import { useContext, useEffect, useState } from 'react';
-import ArrowIcon from '../../../svg/arrow.svg?react'; // eslint-disable-line import/no-unresolved
+import ArrowIcon from '../../../svg/arrow.svg?react';
 import Error from '../../Error.jsx';
 import { errorMessageText } from '../../Utilities/Helpers.jsx';
-import HeartIcon from '../../../svg/heart.svg?react'; // eslint-disable-line import/no-unresolved
+import HeartIcon from '../../../svg/heart.svg?react';
 import { Link } from 'react-router';
 import MetaTitle from '../../Components/MetaTitle.jsx';
 

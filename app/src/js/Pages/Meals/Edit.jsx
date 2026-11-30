@@ -6,15 +6,15 @@ import Auth from '../../Utilities/Auth.js';
 import Error from '../../Error.jsx';
 import Fields from './Partials/Fields.jsx';
 import FoodLink from '../../Components/FoodLink.jsx';
-import HeartIcon from '../../../svg/heart.svg?react'; // eslint-disable-line import/no-unresolved
+import HeartIcon from '../../../svg/heart.svg?react';
 import MetaTitle from '../../Components/MetaTitle.jsx';
 import Modal from '../../Components/Modal.jsx';
 import MyForm from '../../Components/MyForm.jsx';
 import TrackableBody from '../../Components/TrackableBody.jsx';
 import TrackableFoot from '../../Components/TrackableFoot.jsx';
 import TrackableHead from '../../Components/TrackableHead.jsx';
-import { v4 as uuidv4 } from 'uuid'; // eslint-disable-line import/no-unresolved
-import XIcon from '../../../svg/x.svg?react'; // eslint-disable-line import/no-unresolved
+import { v4 as uuidv4 } from 'uuid';
+import XIcon from '../../../svg/x.svg?react';
 
 export default function Edit() {
 	const api = Api.instance();

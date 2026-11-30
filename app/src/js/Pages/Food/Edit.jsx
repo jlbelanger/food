@@ -3,15 +3,15 @@ import { errorMessageText, pluralize, prettyDate } from '../../Utilities/Helpers
 import { Link, useNavigate, useParams } from 'react-router';
 import { useContext, useEffect, useState } from 'react';
 import Auth from '../../Utilities/Auth.js';
-import CheckIcon from '../../../svg/check.svg?react'; // eslint-disable-line import/no-unresolved
+import CheckIcon from '../../../svg/check.svg?react';
 import Error from '../../Error.jsx';
 import Fields from './Partials/Fields.jsx';
-import HeartIcon from '../../../svg/heart.svg?react'; // eslint-disable-line import/no-unresolved
+import HeartIcon from '../../../svg/heart.svg?react';
 import MetaTitle from '../../Components/MetaTitle.jsx';
 import Modal from '../../Components/Modal.jsx';
 import MyForm from '../../Components/MyForm.jsx';
 import PaginatedTable from '../../Components/PaginatedTable.jsx';
-import PencilIcon from '../../../svg/pencil.svg?react'; // eslint-disable-line import/no-unresolved
+import PencilIcon from '../../../svg/pencil.svg?react';
 
 export default function Edit() {
 	const api = Api.instance();

@@ -1,7 +1,7 @@
 import { errorMessageText, foodLabelFn } from '../Utilities/Helpers.jsx';
 import { Field, Form } from '@jlbelanger/formosa';
 import Auth from '../Utilities/Auth.js';
-import PlusIcon from '../../svg/plus.svg?react'; // eslint-disable-line import/no-unresolved
+import PlusIcon from '../../svg/plus.svg?react';
 import PropTypes from 'prop-types';
 import { useState } from 'react';
 

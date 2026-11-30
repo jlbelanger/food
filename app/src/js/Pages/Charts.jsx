@@ -25,7 +25,7 @@ export default function Charts() {
 	const chartRefs = useMemo(() => chartSlugs.map(() => createRef()), chartSlugs);
 	const [datasets, setDatasets] = useState([]);
 	const [error, setError] = useState(false);
-	const [max] = useState(new Date().getTime()); // eslint-disable-line react/hook-use-state
+	const [max] = useState(new Date().getTime());
 	const [min, setMin] = useState('original');
 
 	const getEntries = (ignore) => {

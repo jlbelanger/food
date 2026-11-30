@@ -1,6 +1,6 @@
 import { Field, Form } from '@jlbelanger/formosa';
 import { errorMessageText } from '../Utilities/Helpers.jsx';
-import PlusIcon from '../../svg/plus.svg?react'; // eslint-disable-line import/no-unresolved
+import PlusIcon from '../../svg/plus.svg?react';
 import PropTypes from 'prop-types';
 import { useState } from 'react';
 

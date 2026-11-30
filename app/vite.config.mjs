@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import postcssGlobalData from '@csstools/postcss-global-data';
 import postcssPresetEnv from 'postcss-preset-env';
-import react from '@vitejs/plugin-react'; // eslint-disable-line import/no-unresolved
+import react from '@vitejs/plugin-react';
 import svgr from 'vite-plugin-svgr';
 
 export default defineConfig(() => ({
